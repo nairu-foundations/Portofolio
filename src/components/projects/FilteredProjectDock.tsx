@@ -24,7 +24,7 @@ export const FilteredProjectDock: React.FC<FilteredProjectDockProps> = ({
   onSelectCategory,
   onSelectProject
 }) => {
-  const [activeProjectId, setActiveProjectId] = useState<string>(projects[0]?.id || 'cimart');
+  const [activeProjectId, setActiveProjectId] = useState<string>(projects[0]?.id || 'spk-smart');
 
   const categories: { id: ProjectCategory; label: string; count: number }[] = [
     { id: 'all', label: 'Semua Proyek', count: projects.length },
@@ -32,6 +32,11 @@ export const FilteredProjectDock: React.FC<FilteredProjectDockProps> = ({
       id: 'fullstack',
       label: 'Full-Stack Web',
       count: projects.filter((p) => p.category === 'fullstack').length
+    },
+    {
+      id: 'frontend',
+      label: 'Frontend Web',
+      count: projects.filter((p) => p.category === 'frontend').length
     },
     {
       id: 'mobile',
@@ -49,8 +54,14 @@ export const FilteredProjectDock: React.FC<FilteredProjectDockProps> = ({
   const activeProject =
     filteredProjects.find((p) => p.id === activeProjectId) || filteredProjects[0] || projects[0];
 
+  const getCategoryLabel = (project: Project) => {
+    if (project.category === 'fullstack') return 'Full-Stack Web';
+    if (project.category === 'frontend') return 'Frontend Web';
+    return project.stack.includes('Flutter') ? 'Mobile Flutter' : 'Mobile App';
+  };
+
   return (
-    <div className="absolute inset-0 w-full h-full flex flex-col justify-start sm:justify-between overflow-hidden select-none">
+    <div className="absolute inset-0 w-full h-full flex flex-col justify-between overflow-hidden select-none">
       {/* ocean background */}
       <AnimatedOceanSlideBackground depthLevel={5} />
 
@@ -61,16 +72,22 @@ export const FilteredProjectDock: React.FC<FilteredProjectDockProps> = ({
             <span className="text-[10px] sm:text-xs font-mono font-black uppercase tracking-wider text-[#0f172a] bg-[#fde047] px-2 py-0.5 sm:px-3 sm:py-0.5 rounded-lg border-2 border-[#0f172a] shadow-[2px_2px_0px_#0f172a] inline-block mb-1">
               05 // INDEKS PORTOFOLIO
             </span>
-            <h3 className="text-lg sm:text-2xl font-black text-white sm:text-[#0f172a] tracking-tight drop-shadow-[0_2px_4px_rgba(0,0,0,0.6)] sm:drop-shadow-none">
+            <h3 className="text-lg sm:text-2xl font-black text-white tracking-tight drop-shadow-[0_2px_6px_rgba(0,0,0,0.65)]">
               Eksplorasi Proyek &amp; Hasil Rekayasa
             </h3>
           </div>
 
           {/* category selection */}
-          <div className="grid grid-cols-3 sm:flex sm:items-center gap-1.5 sm:gap-2 w-full sm:w-auto">
+          <div className="grid grid-cols-2 sm:flex sm:items-center gap-1.5 sm:gap-2 w-full sm:w-auto">
             {categories.map((cat) => {
               const shortLabel =
-                cat.id === 'all' ? 'Semua' : cat.id === 'fullstack' ? 'Web' : 'Mobile';
+                cat.id === 'all'
+                  ? 'Semua'
+                  : cat.id === 'fullstack'
+                  ? 'Full-Stack'
+                  : cat.id === 'frontend'
+                  ? 'Frontend'
+                  : 'Mobile';
 
               return (
                 <button
@@ -82,7 +99,7 @@ export const FilteredProjectDock: React.FC<FilteredProjectDockProps> = ({
                       cat.id === 'all' ? projects : projects.filter((p) => p.category === cat.id);
                     if (nextFiltered[0]) setActiveProjectId(nextFiltered[0].id);
                   }}
-                  className={`flex items-center justify-center gap-1.5 px-2 py-2 sm:px-3.5 sm:py-1.5 rounded-xl sm:rounded-2xl text-[11px] sm:text-xs font-mono font-black transition-all cursor-pointer border-2 border-[#0f172a] w-full sm:w-auto shrink-0 ${
+                  className={`flex items-center justify-center gap-1.5 px-2 py-1.5 sm:px-3.5 sm:py-1.5 rounded-xl sm:rounded-2xl text-[11px] sm:text-xs font-mono font-black transition-all cursor-pointer border-2 border-[#0f172a] w-full sm:w-auto shrink-0 ${
                     selectedCategory === cat.id
                       ? 'bg-[#0284c7] text-white shadow-[2px_2px_0px_#0f172a] sm:shadow-[3px_3px_0px_#0f172a] -translate-y-0.5'
                       : 'bg-[#fffdf5] hover:bg-[#fff9d4] text-[#0f172a] shadow-[1.5px_1.5px_0px_#0f172a] sm:shadow-[2px_2px_0px_#0f172a]'
@@ -135,9 +152,9 @@ export const FilteredProjectDock: React.FC<FilteredProjectDockProps> = ({
       </div>
 
       {/* project inspection stage */}
-      <div className="relative z-10 max-w-7xl mx-auto w-full px-4 sm:px-12 mt-2 sm:mt-auto sm:my-auto flex flex-col lg:grid lg:grid-cols-12 gap-3 sm:gap-5 items-stretch lg:items-center">
+      <div className="relative z-10 max-w-7xl mx-auto w-full px-4 sm:px-12 mt-2 sm:my-auto pb-4 sm:pb-6 flex flex-col lg:grid lg:grid-cols-12 gap-3 sm:gap-5 items-stretch lg:items-center min-h-0">
         {/* desktop project selector */}
-        <div className="hidden lg:flex lg:col-span-5 flex-col justify-start space-y-2 lg:max-h-[480px] overflow-y-auto p-1.5 scrollbar-thin scrollbar-thumb-[#0284c7] scrollbar-track-[#fffdf5]/50">
+        <div className="hidden lg:flex lg:col-span-5 flex-col justify-start space-y-2 lg:max-h-[430px] overflow-y-auto p-1.5 scrollbar-thin scrollbar-thumb-[#0284c7] scrollbar-track-[#fffdf5]/50">
           {filteredProjects.map((project, idx) => {
             const isSelected = activeProject.id === project.id;
 
@@ -158,11 +175,7 @@ export const FilteredProjectDock: React.FC<FilteredProjectDockProps> = ({
                       0{idx + 1}
                     </span>
                     <span className="text-[11px] font-mono font-bold text-[#0284c7]">
-                      {project.category === 'fullstack'
-                        ? 'Full-Stack Web'
-                        : project.stack.includes('Flutter')
-                        ? 'Mobile Flutter'
-                        : 'Mobile PWA'}
+                      {getCategoryLabel(project)}
                     </span>
                   </div>
 
@@ -213,20 +226,20 @@ export const FilteredProjectDock: React.FC<FilteredProjectDockProps> = ({
               animate={{ opacity: 1, scale: 1 }}
               exit={{ opacity: 0, scale: 0.98 }}
               transition={{ duration: 0.18 }}
-              className="p-3.5 sm:p-5 rounded-2xl sm:rounded-[24px] bg-[#fffdf5] border-2 border-[#0f172a] shadow-[4px_4px_0px_#0f172a] sm:shadow-[6px_6px_0px_#0f172a] flex flex-col justify-between space-y-2.5 sm:space-y-3"
+              className="p-3.5 sm:p-4 lg:p-5 rounded-2xl sm:rounded-[24px] bg-[#fffdf5] border-2 border-[#0f172a] shadow-[4px_4px_0px_#0f172a] sm:shadow-[6px_6px_0px_#0f172a] flex flex-col justify-between space-y-2.5"
             >
               {/* project preview frame */}
-              <div className="space-y-2 sm:space-y-2">
+              <div className="space-y-2">
                 <ProjectPreviewPlaceholder
                   project={activeProject}
                   isMobileFrame={activeProject.category === 'mobile'}
-                  className="h-[210px] min-[400px]:h-[235px] sm:h-auto sm:aspect-[16/9] sm:max-h-[220px] lg:max-h-none w-full"
+                  className="h-[190px] min-[400px]:h-[210px] sm:h-[220px] lg:h-[240px] w-full"
                 />
 
                 {/* project titles with generous breathing room */}
-                <div className="pt-2 sm:pt-2.5">
+                <div className="pt-1.5 sm:pt-2">
                   <div className="flex items-center justify-between gap-2">
-                    <h4 className="text-base sm:text-xl font-black text-[#0f172a]">
+                    <h4 className="text-base sm:text-lg lg:text-xl font-black text-[#0f172a] leading-snug">
                       {activeProject.title}
                     </h4>
                     <span className="text-[10px] sm:text-[11px] font-mono font-bold text-[#0284c7] bg-[#e0f2fe] px-2 py-0.5 rounded-lg border border-[#0284c7]/40 shrink-0">
@@ -248,7 +261,7 @@ export const FilteredProjectDock: React.FC<FilteredProjectDockProps> = ({
                 {activeProject.metrics.map((m, mIdx) => (
                   <div
                     key={mIdx}
-                    className="p-1 sm:p-2 rounded-lg sm:rounded-xl bg-[#fff9d4] border border-[#0f172a]/50 text-center shadow-[1.5px_1.5px_0px_#0f172a] sm:shadow-[2px_2px_0px_#0f172a]"
+                    className="p-1.5 sm:p-2 rounded-lg sm:rounded-xl bg-[#fff9d4] border border-[#0f172a]/50 text-center shadow-[1.5px_1.5px_0px_#0f172a] sm:shadow-[2px_2px_0px_#0f172a]"
                   >
                     <div className="text-[8px] sm:text-[9px] font-mono font-bold uppercase text-[#8c6239] leading-tight">
                       {m.label}
@@ -261,7 +274,7 @@ export const FilteredProjectDock: React.FC<FilteredProjectDockProps> = ({
               </div>
 
               {/* case study modal button */}
-              <div className="pt-1.5 sm:pt-2 border-t border-[#e2d3b3] flex items-center justify-between gap-2 sm:gap-3">
+              <div className="pt-2 border-t border-[#e2d3b3] flex items-center justify-between gap-2 sm:gap-3">
                 <div className="hidden sm:flex items-center gap-1.5 flex-wrap">
                   {activeProject.stack.slice(0, 4).map((tech) => (
                     <span
@@ -289,7 +302,7 @@ export const FilteredProjectDock: React.FC<FilteredProjectDockProps> = ({
       </div>
 
       {/* seabed spacing */}
-      <div className="relative z-10 hidden sm:block sm:h-20 w-full shrink-0" />
+      <div className="relative z-10 hidden sm:block sm:h-6 lg:h-10 w-full shrink-0" />
     </div>
   );
 };

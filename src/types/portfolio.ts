@@ -1,10 +1,10 @@
-export type ProjectCategory = 'all' | 'fullstack' | 'mobile';
+export type ProjectCategory = 'all' | 'fullstack' | 'frontend' | 'mobile';
 
 export interface Project {
   id: string;
   title: string;
   subtitle: string;
-  category: 'fullstack' | 'mobile';
+  category: 'fullstack' | 'frontend' | 'mobile';
   summary: string;
   description: string;
   architecture: string[];

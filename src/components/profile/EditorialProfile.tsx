@@ -6,6 +6,7 @@ import { ProfilePhotoCard } from './ProfilePhotoCard';
 import { ArchitectureStage } from './ArchitectureStage';
 import { FloodActionButton } from './FloodActionButton';
 import { RebuildConstructionOverlay } from './RebuildConstructionOverlay';
+import { CertificateMarquee } from './CertificateMarquee';
 
 const containerVariants: Variants = {
   hidden: { opacity: 0 },
@@ -130,7 +131,7 @@ export const EditorialProfile: React.FC = () => {
     <section
       id="about"
       ref={sectionRef}
-      className="relative pt-24 pb-32 sm:pt-28 sm:pb-44 bg-gradient-to-b from-[#fdf6db] via-[#f9ecd0] to-[#f7e8c4] overflow-hidden select-none"
+      className="relative pt-24 pb-10 sm:pt-28 sm:pb-12 bg-gradient-to-b from-[#fdf6db] via-[#f9ecd0] to-[#f7e8c4] overflow-hidden select-none"
     >
       <RebuildConstructionOverlay
         isRebuilding={floodState === 'rebuilding'}
@@ -197,7 +198,13 @@ export const EditorialProfile: React.FC = () => {
         </div>
       </motion.div>
 
-      <div className="absolute bottom-0 inset-x-0 h-24 sm:h-32 pointer-events-none z-20 overflow-hidden">
+      {/* Full-Width Certificate Marquee */}
+      <div className="relative z-30 w-full mt-6 sm:mt-8 pb-0">
+        <CertificateMarquee />
+      </div>
+
+      {/* Ombak pasir transisi mulus ke section Proyek (#fdf6db) */}
+      <div className="absolute bottom-0 inset-x-0 h-14 sm:h-20 pointer-events-none z-20 overflow-hidden">
         <svg
           viewBox="0 0 1440 180"
           fill="none"
@@ -205,14 +212,16 @@ export const EditorialProfile: React.FC = () => {
           preserveAspectRatio="none"
           className="w-full h-full"
         >
+          {/* Lapisan belakang */}
           <path
-            d="M0,80 Q380,25 760,75 T1440,50 L1440,180 L0,180 Z"
-            fill={isFlooded ? '#dfcca8' : '#ebdcae'}
-            opacity="0.95"
+            d="M0,75 Q360,20 720,70 T1440,45 L1440,180 L0,180 Z"
+            fill={isFlooded ? '#e5d4b3' : '#f1e4c6'}
+            opacity="0.9"
           />
+          {/* Lapisan depan — menyatu langsung dengan bg-[#fdf6db] milik ProjectShowcase */}
           <path
-            d="M0,105 Q420,60 820,100 T1440,85 L1440,180 L0,180 Z"
-            fill={isFlooded ? '#c4ad82' : '#dfcca8'}
+            d="M0,115 Q420,65 840,110 T1440,90 L1440,180 L0,180 Z"
+            fill="#fdf6db"
           />
         </svg>
       </div>

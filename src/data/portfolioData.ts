@@ -1,25 +1,25 @@
 import type { ProfileData, Project, TechItem, ExperienceItem } from '../types/portfolio';
 
 export const profileData: ProfileData = {
-  name: 'Reyhand Astra',
-  tagline: 'Full-Stack & Mobile Developer',
-  education: 'Teknik Informatika (S1) • Universitas Widyatama',
+  name: 'Rexza Teguh Permana',
+  tagline: 'Full-Stack Developer & Desainer',
+  education: 'Sistem Informasi (S1) • Universitas Bina Sarana Informatika (UBSI) • 2023 - Sekarang',
   status: 'Available for Engineering Roles & Projects',
-  bio: 'Informatics engineering undergraduate focused on building end-to-end web platforms and mobile applications with resilient architecture, clean code, and Linux-driven workflows.',
+  bio: 'Mahasiswa S1 Sistem Informasi di Universitas Bina Sarana Informatika yang berfokus pada pengembangan aplikasi web full-stack, sistem pendukung keputusan, serta pengujian keamanan aplikasi web menggunakan TypeScript, React, Laravel, dan PostgreSQL.',
   experienceStart: 'Active Developer',
-  avatarUrl: '/avatar.svg',
+  avatarUrl: '/avatar.jpeg',
   interests: [
-    'Web Architecture',
-    'Mobile Systems',
-    'Linux Ecosystem',
-    'Software Reliability',
-    'Reactive Interfaces'
+    'Full-Stack Web Architecture',
+    'Web Application Security',
+    'Decision Support Systems',
+    'UI/UX & Frontend Animations',
+    'Agile Scrum Workflows'
   ],
   contact: {
-    email: 'ryhndastra@gmail.com',
-    github: 'https://github.com/ryhndastra',
-    linkedin: 'https://linkedin.com/in/reyhand-astra',
-    location: 'Indonesia'
+    email: 'reksateguhpermana@gmail.com',
+    github: 'https://github.com/nairu-foundations',
+    linkedin: 'https://linkedin.com/in/rexza-teguh-permana',
+    location: 'Yogyakarta, Indonesia'
   }
 };
 
@@ -33,7 +33,7 @@ export const techStackData: TechItem[] = [
     color: '#3178C6',
     roleTag: 'Type Contracts',
     usageContext: 'Type-safe contracts across full-stack applications and component props',
-    projectLinks: ['cimart', 'kalorin-ai']
+    projectLinks: ['spk-smart', 'desa-pilangsari', 'smkn1-ujungbatu']
   },
   {
     name: 'React',
@@ -42,38 +42,28 @@ export const techStackData: TechItem[] = [
     iconKey: 'react',
     color: '#0284c7',
     roleTag: 'Component UI',
-    usageContext: 'Component-driven UI, state management, custom hooks, and interactive flows',
-    projectLinks: ['cimart', 'kalorin-ai']
+    usageContext: 'Component-driven UI, state management, custom hooks, and interactive dashboards',
+    projectLinks: ['spk-smart', 'desa-pilangsari', 'smkn1-ujungbatu']
   },
   {
-    name: 'Next.js',
+    name: 'Vite',
     category: 'frontend',
     layer: 'client',
-    iconKey: 'nextdotjs',
-    color: '#0f172a',
-    roleTag: 'App Framework',
-    usageContext: 'Server-side rendering, static generation, and edge routing',
-    projectLinks: ['cimart']
+    iconKey: 'vite',
+    color: '#646CFF',
+    roleTag: 'Build Tool',
+    usageContext: 'Fast development server, HMR, and optimized production bundling',
+    projectLinks: ['spk-smart', 'desa-pilangsari', 'smkn1-ujungbatu']
   },
   {
-    name: 'Flutter',
-    category: 'mobile',
-    layer: 'client',
-    iconKey: 'flutter',
-    color: '#0284c7',
-    roleTag: 'Native Mobile',
-    usageContext: 'Cross-platform native mobile apps for iOS and Android with 60fps reactive UI',
-    projectLinks: ['villanakey']
-  },
-  {
-    name: 'Tailwind CSS v4',
+    name: 'Tailwind CSS',
     category: 'frontend',
     layer: 'client',
     iconKey: 'tailwindcss',
     color: '#06b6d4',
     roleTag: 'Design Tokens',
-    usageContext: 'Modern utility-first styling, design tokens, and fluid responsive layouts',
-    projectLinks: ['cimart', 'kalorin-ai']
+    usageContext: 'Utility-first styling, responsive layouts, and modern dashboard interfaces',
+    projectLinks: ['spk-smart', 'smkn1-ujungbatu', 'kedai-siiteng']
   },
   {
     name: 'JavaScript',
@@ -82,8 +72,8 @@ export const techStackData: TechItem[] = [
     iconKey: 'javascript',
     color: '#eab308',
     roleTag: 'Scripting Core',
-    usageContext: 'Core web scripting, DOM events, and asynchronous event loops',
-    projectLinks: ['cimart']
+    usageContext: 'Core web scripting, DOM events, localStorage persistence, and async flows',
+    projectLinks: ['kedai-siiteng', 'spk-smart']
   },
 
   // backend engine layer
@@ -94,18 +84,18 @@ export const techStackData: TechItem[] = [
     iconKey: 'laravel',
     color: '#ef4444',
     roleTag: 'MVC & REST Engine',
-    usageContext: 'Robust REST APIs, Inertia backend routing, authentication, and transaction handling',
-    projectLinks: ['cimart']
+    usageContext: 'Backend routing, order state machines, Blade templating, and QR session management',
+    projectLinks: ['kedai-siiteng']
   },
   {
-    name: 'Node.js',
+    name: 'PHP',
     category: 'backend',
     layer: 'backend',
-    iconKey: 'nodejs',
-    color: '#22c55e',
-    roleTag: 'Server Runtime',
-    usageContext: 'High-throughput microservices, real-time WebSockets, and build automation tooling',
-    projectLinks: ['kalorin-ai']
+    iconKey: 'php',
+    color: '#777BB4',
+    roleTag: 'Server Language',
+    usageContext: 'Server-side scripting and local development environment with Laragon',
+    projectLinks: ['kedai-siiteng']
   },
 
   // database and cloud persistence layer
@@ -116,8 +106,8 @@ export const techStackData: TechItem[] = [
     iconKey: 'postgresql',
     color: '#2563eb',
     roleTag: 'Relational Core',
-    usageContext: 'Relational data modeling, complex queries, indexing, and transactional integrity',
-    projectLinks: ['kalorin-ai']
+    usageContext: 'Relational data modeling, complex queries, and transactional integrity',
+    projectLinks: ['spk-smart']
   },
   {
     name: 'Supabase',
@@ -126,8 +116,8 @@ export const techStackData: TechItem[] = [
     iconKey: 'supabase',
     color: '#10b981',
     roleTag: 'Cloud Postgres & Auth',
-    usageContext: 'Managed Postgres backend, row-level security policies, real-time subscriptions, and auth',
-    projectLinks: ['kalorin-ai']
+    usageContext: 'Managed Postgres backend, authentication, and GitHub-integrated deployments',
+    projectLinks: ['spk-smart']
   },
   {
     name: 'MySQL',
@@ -136,50 +126,20 @@ export const techStackData: TechItem[] = [
     iconKey: 'mysql',
     color: '#0284c7',
     roleTag: 'Transactional DB',
-    usageContext: 'E-commerce relational database schemas, ACID transactions, and optimized indexing',
-    projectLinks: ['cimart']
-  },
-  {
-    name: 'Firebase',
-    category: 'backend',
-    layer: 'database',
-    iconKey: 'firebase',
-    color: '#f59e0b',
-    roleTag: 'NoSQL & Real-Time Sync',
-    usageContext: 'Cloud Firestore real-time calendar syncing, FCM push notifications, and Auth',
-    projectLinks: ['villanakey', 'cimart']
-  },
-  {
-    name: 'Prisma ORM',
-    category: 'backend',
-    layer: 'database',
-    iconKey: 'prisma',
-    color: '#6366f1',
-    roleTag: 'Type-Safe ORM',
-    usageContext: 'Type-safe database migrations, declarative schema modeling, and optimized queries',
-    projectLinks: ['kalorin-ai']
+    usageContext: 'Relational database schemas for Laravel ordering and cashier systems',
+    projectLinks: ['kedai-siiteng']
   },
 
-  // infrastructure and devops layer
+  // infrastructure, security and tools layer
   {
-    name: 'Linux',
+    name: 'Burp Suite',
     category: 'tools',
     layer: 'devops',
-    iconKey: 'linux',
-    color: '#eab308',
-    roleTag: 'System OS',
-    usageContext: 'Primary Unix environment, Bash scripting, system service management, and workflow',
-    projectLinks: ['cimart', 'villanakey', 'kalorin-ai']
-  },
-  {
-    name: 'Docker',
-    category: 'tools',
-    layer: 'devops',
-    iconKey: 'docker',
-    color: '#0284c7',
-    roleTag: 'Containerization',
-    usageContext: 'Containerized deployment, multi-stage builds, and consistent staging environments',
-    projectLinks: ['cimart']
+    iconKey: 'burpsuite',
+    color: '#f97316',
+    roleTag: 'Security Testing',
+    usageContext: 'Web application penetration testing, request interception, and vulnerability assessment',
+    projectLinks: ['spk-smart']
   },
   {
     name: 'Git',
@@ -188,8 +148,8 @@ export const techStackData: TechItem[] = [
     iconKey: 'git',
     color: '#f97316',
     roleTag: 'Version Control',
-    usageContext: 'Version control, feature branching workflows, code reviews, and CI/CD pipelines',
-    projectLinks: ['cimart', 'villanakey', 'kalorin-ai']
+    usageContext: 'Version control, branching workflows, and repository management via nairu-foundations',
+    projectLinks: ['spk-smart', 'desa-pilangsari', 'smkn1-ujungbatu', 'kedai-siiteng']
   },
   {
     name: 'Vercel',
@@ -198,208 +158,243 @@ export const techStackData: TechItem[] = [
     iconKey: 'vercel',
     color: '#0f172a',
     roleTag: 'Edge Deployment',
-    usageContext: 'Edge deployment, continuous integration, and global CDN delivery for web apps',
-    projectLinks: ['kalorin-ai']
+    usageContext: 'Continuous deployment and fast global CDN hosting for React/Vite applications',
+    projectLinks: ['spk-smart']
+  },
+  {
+    name: 'Trello',
+    category: 'tools',
+    layer: 'devops',
+    iconKey: 'trello',
+    color: '#0079BF',
+    roleTag: 'Agile Scrum',
+    usageContext: 'Sprint backlogs, User Stories tracking, and structured project checklists',
+    projectLinks: ['spk-smart']
   }
 ];
 
 export const projectsData: Project[] = [
   {
-    id: 'cimart',
-    title: 'CiMart (CibendaMart)',
-    subtitle: 'Rural E-Commerce Platform for Desa Cibenda, Pangandaran',
+    id: 'spk-smart',
+    title: 'SPK Penilaian Mahasiswa PKL (Metode SMART)',
+    subtitle: 'Sistem Pendukung Keputusan untuk PT Seven Inc.',
     category: 'fullstack',
-    summary: 'Platform e-commerce desa yang dibangun atas permintaan Wakil Rektor & Prodi untuk memberdayakan transaksi komoditas sembako, hasil tani, ternak, ikan, dan UMKM warga Desa Cibenda.',
-    description: 'Proyek inisiatif digitalisasi desa yang dimandatkan langsung oleh pimpinan kampus bekerjasama dengan perangkat Desa Cibenda. Platform ini menjembatani produsen desa langsung dengan pembeli regional melalui integrasi peta dan pembayaran terotomatisasi.',
+    summary: 'Aplikasi web full-stack untuk penilaian mahasiswa PKL di PT Seven Inc. menggunakan metode Simple Multi-Attribute Rating Technique (SMART), lengkap dengan evaluasi keamanan menggunakan Burp Suite.',
+    description: 'Dikembangkan menggunakan alur Agile Scrum (Trello) dengan React, TypeScript, Vite, PostgreSQL, dan Supabase. Proyek ini juga menjadi objek pengujian penetrasi (penetration testing) dan laporan proyek akhir keamanan web.',
     architecture: [
-      'Backend monolitik Laravel dengan routing frontend React TypeScript via Inertia.js',
-      'WebSockets untuk sinkronisasi pesanan dan status transaksi real-time',
-      'Firebase Cloud Messaging (FCM) untuk push notification otomatis',
-      'Integrasi Leaflet / OpenStreetMap untuk pemetaan titik pengantaran desa',
-      'Payment gateway Midtrans otomatis dengan otentikasi Google OAuth',
-      'Containerisasi Docker untuk memastikan reliabilitas deployment antar server'
+      'Frontend modern berbasis React, TypeScript, Vite, dan Tailwind CSS',
+      'Database relasional PostgreSQL yang dikelola melalui Supabase',
+      'Perhitungan bobot dan perankingan otomatis menggunakan metode SMART',
+      'Pengujian keamanan aplikasi web menggunakan Burp Suite',
+      'Deployment produksi terintegrasi GitHub di Vercel'
     ],
     stack: [
-      'Laravel',
-      'Inertia.js',
       'React',
       'TypeScript',
-      'MySQL',
-      'Tailwind CSS',
-      'Docker',
-      'FCM',
-      'WebSockets',
-      'Leaflet / OSM',
-      'Midtrans',
-      'Google OAuth'
+      'Vite',
+      'PostgreSQL',
+      'Supabase',
+      'Vercel',
+      'Burp Suite',
+      'Trello'
     ],
     highlights: [
-      'Inisiatif resmi atas penugasan Warek & Prodi Teknik Informatika',
-      'Mendukung komoditas sembako, pertanian, peternakan, perikanan, dan kerajinan',
-      'Sistem pembayaran digital instan dan pemetaan akurat level desa'
+      'Diimplementasikan untuk studi kasus penilaian mahasiswa PKL PT Seven Inc.',
+      'Manajemen proyek terstruktur dengan Sprint Backlog & User Stories (US-01 – US-14)',
+      'Dilengkapi laporan evaluasi keamanan web berbasis penetration testing'
     ],
-    challenges: 'Dikerjakan dan diarsiteki secara mandiri dari nol hingga tahap produksi karena keterbatasan anggota tim.',
-    role: 'Full-Stack Engineer',
-    demoUrl: 'https://cimart.ryhndastra.site',
-    isPrivateRepo: true,
-    privateRepoReason: 'Repository privat karena hak cipta institusi & kerahasiaan data',
-    imageUrl: '/projects/CibendaMart.png',
+    challenges: 'Memastikan akurasi perhitungan bobot metode SMART sekaligus menutup celah keamanan dasar pada alur autentikasi dan input data.',
+    role: 'Full-Stack Developer & Security Tester',
+    demoUrl: 'https://spk-penilaian-mahasiswa-pkl-metode.vercel.app/',
+    githubUrl: 'https://github.com/nairu-foundations',
+    imageUrl: '/projects/spk-smart.png',
     imageFit: 'cover',
     featured: true,
     metrics: [
-      { label: 'Engineering', value: 'Full-Stack Developer' },
-      { label: 'Architecture', value: 'Laravel Inertia' },
-      { label: 'Payment API', value: 'Midtrans Iris' }
+      { label: 'Method', value: 'SMART DSS' },
+      { label: 'Database', value: 'PostgreSQL / Supabase' },
+      { label: 'Hosting', value: 'Vercel' }
     ]
   },
   {
-    id: 'villanakey',
-    title: 'villaNaKey',
-    subtitle: 'Aplikasi Mobile Booking & Manajemen Reservasi Villa Keluarga',
-    category: 'mobile',
-    summary: 'Aplikasi mobile booking khusus untuk mendukung operasional bisnis hospitality villa pribadi keluarga dengan sinkronisasi kalender real-time tanpa risiko double-booking.',
-    description: 'Dikembangkan sebagai proyek akhir kampus untuk mendigitalisasi pemesanan villa keluarga, mengeliminasi risiko double-booking, dan mempermudah pengecekan jadwal reservasi bagi pengelola dan tamu.',
+    id: 'kedai-siiteng',
+    title: 'Kedai Siiteng Coffee & Kitchen',
+    subtitle: 'Sistem Pemesanan QR Meja & Manajemen Kasir Berbasis Laravel',
+    category: 'fullstack',
+    summary: 'Aplikasi web pemesanan restoran dan manajemen kasir berbasis Laravel dengan alur antrean pesanan, pemindahan meja, serta pemindaian QR code meja yang menjaga kompatibilitas stiker lama.',
+    description: 'Memudahkan operasional kasir dalam memantau status pesanan dari paid, processing, ready, hingga completed, dilengkapi fitur filter status, pencarian transaksi, dan checklist item yang tersimpan di localStorage.',
     architecture: [
-      'Aplikasi mobile multi-platform dibangun dengan Flutter dan Dart SDK',
-      'Firebase Authentication untuk otentikasi aman pengelola dan tamu',
-      'Cloud Firestore NoSQL real-time database untuk sinkronisasi instan jadwal reservasi',
-      'Komponen custom calendar interaktif dengan highlight tanggal booking aktif'
+      'Backend MVC Laravel dengan Blade templating untuk dashboard kasir',
+      'Alur transisi status pesanan berurutan (paid → processing → ready → completed)',
+      'Manajemen token QR meja dengan grace period agar stiker QR lama tetap valid saat regenerasi',
+      'Fitur Pindah Meja dan checklist pesanan persisten di browser menggunakan localStorage'
     ],
     stack: [
-      'Flutter',
-      'Dart',
-      'Firebase Auth',
-      'Cloud Firestore',
-      'Mobile Architecture'
+      'Laravel',
+      'PHP',
+      'MySQL',
+      'Blade',
+      'Tailwind CSS',
+      'JavaScript'
     ],
     highlights: [
-      'Digunakan langsung pada operasional villa pribadi keluarga',
-      'Sinkronisasi status booking instan tanpa latency',
-      'Kalender interaktif visual untuk kemudahan reservasi tanggal'
+      'Filter tab status antrean kasir real-time (Semua, Perlu Disiapkan, Sedang Diproses, Siap Disajikan)',
+      'Grace period token QR code untuk backward compatibility stiker meja',
+      'Checklist item tersaji yang persisten di sisi kasir'
     ],
-    challenges: 'Proyek aplikasi mobile pertama; mempelajari Flutter dan reaktif state management dari nol bersama kelompok di bawah tenggat waktu akademik yang ketat.',
-    role: 'Mobile Developer & Technical Lead',
-    githubUrl: 'https://github.com/ryhndastra/villanakey',
-    isMobileApp: true,
-    demoStatusLabel: 'Aplikasi Mobile Native (Demo/APK on request)',
-    imageUrl: '/projects/villa.png',
-    imageFit: 'contain',
+    challenges: 'Menjaga konsistensi alur transisi status pesanan dan memastikan regenerasi kode QR meja tidak langsung memutus sesi pelanggan yang sudah memindai stiker lama.',
+    role: 'Full-Stack Developer',
+    demoUrl: 'https://barcodeapp.site.je',
+    isPrivateRepo: true,
+    privateRepoReason: 'Repository privat untuk operasional aplikasi',
+    imageUrl: '/projects/kedai-siiteng.png',
+    imageFit: 'cover',
     featured: true,
     metrics: [
-      { label: 'Mobile Engine', value: 'Flutter & Dart' },
-      { label: 'Database Sync', value: 'Real-Time NoSQL' },
-      { label: 'State & Cloud', value: 'Firebase Suite' }
+      { label: 'Framework', value: 'Laravel PHP' },
+      { label: 'Order Flow', value: '4-Stage Queue' },
+      { label: 'QR System', value: 'Token Grace Period' }
     ]
   },
   {
-    id: 'kalorin-ai',
-    title: 'kalorinAi',
-    subtitle: 'Platform Web Nutrisi & Tracking Kalori Berbasis Computer Vision AI',
-    category: 'fullstack',
-    summary: 'Platform pelacak nutrisi cerdas dengan pengenalan citra piring makanan berbasis AI untuk menghitung kalori, makronutrien, serta rekomendasi harian.',
-    description: 'Capstone Project Dicoding CodingCamp 2026 Powered by DBS Foundation yang dikembangkan bersama tim 6 orang (2 Data Analyst, 2 AI Engineer, 2 Fullstack). Fitur mencakup kalkulator BMI, tracking asupan harian, streak, insight AI, dan rekomendasi menu.',
+    id: 'desa-pilangsari',
+    title: 'Website Pemerintah Desa Pilangsari',
+    subtitle: 'Portal Informasi Resmi Desa Pilangsari - Gesi, Sragen',
+    category: 'frontend',
+    summary: 'Website profil dan layanan informasi publik untuk Pemerintah Desa Pilangsari, Kecamatan Gesi, Kabupaten Sragen yang dibangun dengan React, TypeScript, dan Vite.',
+    description: 'Dirancang untuk menghadirkan informasi pemerintahan desa, profil wilayah, serta layanan warga secara cepat, responsif, dan mudah diakses melalui perangkat mobile maupun desktop.',
     architecture: [
-      'Client web modern menggunakan React, Vite, dan Tailwind CSS v4',
-      'Database dan layer data menggunakan Supabase dan Prisma ORM',
-      'Sistem otentikasi aman menggunakan Firebase Auth',
-      'Pipeline computer vision TensorFlow/Keras di backend Python untuk mendeteksi porsi dan nilai gizi (kalori, protein, lemak, karbohidrat)',
-      'Mesin rekomendasi harian adaptif berdasarkan target kalori pengguna'
+      'Single Page Application (SPA) dengan React, TypeScript, dan Vite',
+      'Desain responsif yang dioptimalkan untuk akses perangkat mobile warga',
+      'Manajemen kode sumber dan kolaborasi terbuka melalui GitHub nairu-foundations'
     ],
     stack: [
       'React',
-      'Vite',
-      'Tailwind CSS v4',
       'TypeScript',
-      'Supabase',
-      'Prisma ORM',
-      'Firebase Auth',
-      'TensorFlow',
-      'Python'
+      'Vite',
+      'Tailwind CSS'
     ],
     highlights: [
-      'Capstone Project Dicoding CodingCamp 2026 Powered by DBS Foundation',
-      'Deteksi citra makanan otomatis untuk kalkulasi makronutrien instan',
-      'Sistem insight harian dan rekomendasi personal berbasis AI'
+      'Menyajikan informasi resmi Pemerintah Desa Pilangsari - Gesi, Sragen',
+      'Performa build cepat dan antarmuka ringan',
+      'Kode sumber terpublikasi di organisasi GitHub nairu-foundations'
     ],
-    challenges: 'Menggarap seluruh arsitektur web dan integrasi API secara mandiri di tengah jadwal padat antara perkuliahan semester aktif dan bootcamp.',
-    role: 'Lead Web Full-Stack Developer',
-    githubUrl: 'https://github.com/ryhndastra/kalorin-ai',
-    demoUrl: 'https://kalorin-ai.vercel.app',
-    imageUrl: '/projects/kalorinLogo.png',
-    imageFit: 'contain',
+    challenges: 'Menyusun hierarki informasi pemerintahan desa agar tetap ringkas, jelas, dan mudah dinavigasi oleh masyarakat umum.',
+    role: 'Frontend Developer',
+    githubUrl: 'https://github.com/nairu-foundations/pemerintah-desa-pilangsari-gesi-sragen.git',
+    imageUrl: '/projects/desa-pilangsari.png',
+    imageFit: 'cover',
     featured: true,
     metrics: [
-      { label: 'Capstone Team', value: '6 Engineers' },
-      { label: 'AI Inference', value: 'TensorFlow CNN' },
-      { label: 'Web Platform', value: 'React & Vite' }
+      { label: 'Platform', value: 'React & Vite' },
+      { label: 'Type Safety', value: 'TypeScript' },
+      { label: 'Scope', value: 'Public Gov Portal' }
+    ]
+  },
+ {
+    id: 'smkn1-ujungbatu',
+    title: 'Website & Admin Dashboard SMKN 1 Ujung Batu',
+    subtitle: 'Portal Multi-Halaman Sekolah, PPDB & Manajemen Konten',
+    category: 'fullstack',
+    summary: 'Website resmi multi-halaman untuk SMKN 1 Ujung Batu (Rokan Hulu, Riau) lengkap dengan informasi Jurusan, Kemitraan Industri (45+ Mitra), Bursa Kerja Khusus (BKK), PPDB, serta Portal Admin.',
+    description: 'Mencakup pengembangan halaman profil sekolah, informasi akademik & Teaching Factory Terpadu, jadwal, galeri, serta dashboard admin (AdminLogin, PhotoManagerTab) untuk mengelola konten sekolah secara mandiri.',
+    architecture: [
+      'Antarmuka interaktif dengan React, TypeScript, Vite, dan Tailwind CSS',
+      'Animasi transisi halaman dan komponen menggunakan Framer Motion',
+      'Modul dashboard admin terpisah untuk autentikasi dan manajemen galeri foto',
+      'Deployment produksi terintegrasi GitHub di Vercel'
+    ],
+    stack: [
+      'React',
+      'TypeScript',
+      'Vite',
+      'Tailwind CSS',
+      'Framer Motion',
+      'Vercel'
+    ],
+    highlights: [
+      'Menampilkan informasi 45+ mitra perusahaan, BKK, dan Teaching Factory Terpadu',
+      'Dilengkapi modul portal PPDB dan manajemen foto (PhotoManagerTab)',
+      'Transisi antarmuka halus dengan Framer Motion'
+    ],
+    challenges: 'Merancang struktur navigasi sekolah yang lengkap (Profil, Jurusan, Kemitraan, Kesiswaan, PPDB, Admin) agar tetap rapi, responsif, dan mudah dikelola oleh staf sekolah.',
+    role: 'Full-Stack Developer & UI Designer',
+    githubUrl: 'https://github.com/nairu-foundations/smk-negeri-1-ujung-batu',
+    demoUrl: 'https://smk-negeri-1-ujung-batu-ph9k-8qj6cep8r-nairuxza-2650s-projects.vercel.app/',
+    imageUrl: '/projects/smkn1-ujungbatu.png',
+    imageFit: 'cover',
+    featured: true,
+    metrics: [
+      { label: 'Framework', value: 'React & TS' },
+      { label: 'Animation', value: 'Framer Motion' },
+      { label: 'Hosting', value: 'Vercel' }
     ]
   }
 ];
 
 export const experienceData: ExperienceItem[] = [
   {
-    id: 'edu-widyatama',
+    id: 'edu-ubsi',
     period: '2023 - Sekarang',
-    role: 'S1 Teknik Informatika',
-    organization: 'Universitas Widyatama (Angkatan 2023)',
+    role: 'S1 Sistem Informasi',
+    organization: 'Universitas Bina Sarana Informatika (UBSI)',
     badge: 'Pendidikan Formal',
     category: 'education',
     description:
-      'Menempuh studi sarjana Teknik Informatika dengan pendalaman fundamental ilmu komputer, struktur data, algoritma, rekayasa perangkat lunak, dan mengambil penjurusan spesialisasi Database / Data Analyst.',
+      'Menempuh studi sarjana Sistem Informasi (NIM: 19231954) dengan fokus pada rekayasa perangkat lunak, perancangan sistem informasi berbasis web, keamanan aplikasi web, serta penyusunan laporan proyek akhir dan publikasi ilmiah.',
     highlights: [
-      'Penjurusan Database & Data Analyst',
-      'Pemodelan Data Relasional & Optimasi Query SQL',
-      'Fundamental Rekayasa Perangkat Lunak & Algoritma'
+      'Pengembangan Proyek Akhir SPK Penilaian Mahasiswa PKL Metode SMART',
+      'Praktikum Keamanan Web menggunakan DVWA & Burp Suite',
+      'Pengajuan naskah jurnal ilmiah melalui Open Journal Systems (OJS)'
     ],
-    tech: ['Database Systems', 'Data Analysis', 'SQL', 'Algorithms', 'Software Engineering', 'System Design']
+    tech: ['System Design', 'Web Security', 'SQL', 'Algorithms', 'Software Engineering', 'Academic Research']
   },
   {
-    id: 'exp-dicoding-dbs',
-    period: 'Feb 2026 - Jul 2026',
-    role: 'Fullstack Developer (Learning Path)',
-    organization: 'Dicoding CodingCamp 2026 Powered by DBS Foundation',
-    badge: 'Intensive Bootcamp',
+    id: 'exp-dts-komdigi',
+    period: 'Mei 2025 - Jun 2025',
+    role: 'Peserta Pelatihan Digital Entrepreneurship Academy (DEA)',
+    organization: 'Digital Talent Scholarship (DTS) – BPSDM Komdigi',
+    badge: 'Pelatihan Nasional',
     category: 'bootcamp',
     description:
-      'Program beasiswa pelatihan intensif Fullstack Developer dari Dicoding dan DBS Foundation. Membangun arsitektur frontend web modern (React & Vite), integrasi API backend type-safe, otentikasi data, dan berkolaborasi dalam Capstone Project kalorinAI.',
+      'Menyelesaikan pelatihan Pemasaran Digital dengan Kecerdasan Buatan (AI) untuk Wirausaha yang diselenggarakan oleh BLSDM Komdigi Yogyakarta sebagai bagian dari program Digital Talent Scholarship 2025.',
     highlights: [
-      'Lulusan Jalur Fullstack Developer',
-      'Integrasi REST API, State Management & Cloud DB',
-      'Kolaborasi Tim Capstone Project kalorinAI'
+      'Pemanfaatan AI untuk riset pasar dan persona pelanggan',
+      'Pembuatan konten digital (teks, gambar, video) berbasis AI',
+      'Optimasi kampanye dan analisis data pemasaran digital'
     ],
-    tech: ['React', 'TypeScript', 'Node.js', 'Supabase', 'Prisma ORM', 'Tailwind CSS', 'REST API']
+    tech: ['Digital Marketing', 'Generative AI', 'Data Analysis', 'Content Strategy']
   },
   {
-    id: 'exp-cimart-mbkm',
-    period: 'Jul 2026 - Sekarang',
-    role: 'Full-Stack Developer',
-    organization: 'Inisiatif MBKM / KKN Tematik & Capstone Kampus Desa Cibenda',
-    badge: 'MBKM / Capstone Kampus',
+    id: 'exp-freelance-web',
+    period: '2025 - Sekarang',
+    role: 'Full-Stack Web Developer',
+    organization: 'Proyek Independen & nairu-foundations',
+    badge: 'Web Development',
     category: 'project',
     description:
-      'Inisiatif MBKM / KKN Tematik resmi dari kampus yang menjadi Capstone Project untuk digitalisasi komoditas ekonomi warga Desa Cibenda, Pangandaran. Dikerjakan secara mandiri dari perancangan arsitektur sistem, integrasi payment gateway Midtrans, notifikasi FCM, hingga deployment produksi.',
+      'Mengembangkan berbagai aplikasi web untuk instansi pemerintahan desa, institusi pendidikan, dan bisnis kuliner mulai dari perancangan antarmuka, pengembangan backend/database, hingga deployment.',
     highlights: [
-      'Mandat Resmi Pimpinan Kampus & Perangkat Desa',
-      'Development Arsitektur End-to-End',
-      'Integrasi Payment Gateway Midtrans & WebSockets'
+      'Membangun Website Pemerintah Desa Pilangsari - Gesi, Sragen',
+      'Mengembangkan Portal & Dashboard Admin SMKN 1 Ujung Batu',
+      'Membangun sistem pemesanan QR & kasir Laravel untuk Kedai Siiteng Coffee & Kitchen'
     ],
-    tech: ['Laravel', 'Inertia.js', 'React', 'MySQL', 'Docker', 'WebSockets', 'Midtrans', 'Leaflet']
+    tech: ['React', 'TypeScript', 'Vite', 'Laravel', 'PHP', 'PostgreSQL', 'Supabase', 'MySQL', 'Tailwind CSS']
   },
   {
-    id: 'exp-rework-cybersecurity',
-    period: 'Agu 2026 - Des 2026',
-    role: 'Cyber Security Trainee (Red Team Focus)',
-    organization: 'Cyber Security Bootcamp by Rework Academy',
-    badge: 'Cyber Security Bootcamp',
+    id: 'exp-web-security',
+    period: 'Okt 2026 - Des 2026',
+    role: 'Web Security Practicum & Pentesting',
+    organization: 'Praktikum Keamanan Web & Evaluasi Proyek Akhir',
+    badge: 'Cybersecurity',
     category: 'security',
     description:
-      'Pelatihan intensif keamanan siber komprehensif mulai dari fundamental cybersecurity, vulnerability assessment, web application penetration testing (OWASP Top 10), network penetration testing, bug bounty hunting, hingga penyusunan security reporting profesional. Fokus mendalam pada Red Team (Offensive Security) dengan pemahaman komplementer Blue Team (Defensive) dan Purple Team.',
+      'Melaksanakan modul praktikum keamanan aplikasi web menggunakan Damn Vulnerable Web Application (DVWA) dan pengujian penetrasi (penetration testing) menggunakan Burp Suite pada sistem SPK Penilaian Mahasiswa PKL.',
     highlights: [
-      'Web Application & Network Penetration Testing',
-      'Metodologi Bug Bounty & Eksploitasi OWASP Top 10',
-      'Vulnerability Assessment & Security Reporting',
-      'Fokus Offensive Red Team dengan Pemahaman Blue/Purple Team'
+      'Analisis kerentanan web menggunakan Burp Suite',
+      'Penyelesaian modul praktikum DVWA',
+      'Penyusunan Laporan Proyek Akhir evaluasi keamanan sistem'
     ],
-    tech: ['Web App Pentesting', 'Network Security', 'OWASP Top 10', 'Bug Bounty', 'Red Teaming', 'Linux Security', 'Security Reporting']
+    tech: ['Burp Suite', 'DVWA', 'Web App Pentesting', 'Security Reporting']
   }
 ];

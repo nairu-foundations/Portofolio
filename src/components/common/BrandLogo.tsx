@@ -27,7 +27,7 @@ export const BrandLogo: React.FC<BrandLogoProps> = ({
       <div className="relative flex items-center justify-center transition-transform group-hover:scale-105 select-none">
         <img
           src="/ryhndastra.png"
-          alt="Reyhand Astra Logo"
+          alt="Rexza Teguh Permana Logo"
           className={`${currentSize.img} object-contain drop-shadow-md`}
           loading="eager"
         />
@@ -42,7 +42,7 @@ export const BrandLogo: React.FC<BrandLogoProps> = ({
                 : 'text-white drop-shadow-sm'
             } ${currentSize.text}`}
           >
-            Reyhand Astra
+            REXZA TEGUH PERMANA
           </span>
           <span
             className={`text-[11px] font-mono font-bold flex items-center gap-1 transition-colors duration-300 ${
